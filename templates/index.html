@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Portfolio</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="glass-container">
+        <header>
+            <nav>
+                <div class="logo">Portfolio</div>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="hero">
+            <div class="hero-content">
+                <h1>Hello, I'm <span class="highlight">Developer</span></h1>
+                <p>Building beautiful, modern, and containerized applications.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary">View Work</button>
+                    <button class="btn btn-secondary">Contact Me</button>
+                </div>
+            </div>
+            <div class="hero-graphic">
+                <div class="circle-1"></div>
+                <div class="circle-2"></div>
+                <!-- Interactive element -->
+                <div class="card glass-card swing-on-hover">
+                    <p>Dockerized</p>
+                    <h3>Django App</h3>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
